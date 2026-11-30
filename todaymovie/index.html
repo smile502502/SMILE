@@ -32,7 +32,7 @@ h2 { color: #F4D03F; font-size: 15px; border-bottom: 1px solid #3B1010; padding-
 </head>
 <body>
 <h1>清泉看大片</h1>
-<p style="text-align:center;color:#d0c0a0;font-size:12px;">清泉看大片_2026-11-28</p>
+<p style="text-align:center;color:#d0c0a0;font-size:12px;">清泉看大片_2026-11-30</p>
 <div id="content">加载中...</div>
 <div class="overlay" id="overlay" onclick="closeDetail(event)">
   <div class="detail" id="detailBox"></div>
@@ -53,7 +53,7 @@ function getVoiceDate(info) {
   if (lines.length < 2) return '';
   var ms = lines.slice(1).join('；').match(/\d{1,2}\/\d{1,2}/g);
   if (!ms) return '';
-  var winFrom = winYmd('20261122'), winTo = winYmd('20261128');
+  var winFrom = winYmd('20261124'), winTo = winYmd('20261130');
   if (isNaN(winFrom.getTime()) || isNaN(winTo.getTime())) return '';
   var baseYear = winTo.getFullYear();
   for (var i = 0; i < ms.length; i++) {
@@ -127,9 +127,9 @@ fetch('todaymovie_data.json').then(r=>r.json()).then(data=>{
   });
   html+='</div><h2>电视剧</h2><div class="grid">';
   data.dramas.forEach(function(item){
+    if(item.newToday) return;
     allItems.push(item); var idx = allItems.length - 1;
-    var tag=item.newToday?'<div class="new-tag">今日新增</div>':'';
-    html+='<div class="movie" onclick="showDetail(allItems['+idx+'])"><div class="poster"><div class="poster-text">'+item.name+'</div></div>'+tag+'<div class="name">'+item.name+'</div><div class="info"><span class="channel">'+item.channel+'</span></div></div>';
+    html+='<div class="movie" onclick="showDetail(allItems['+idx+'])"><div class="poster"><div class="poster-text">'+item.name+'</div></div><div class="name">'+item.name+'</div><div class="info"><span class="channel">'+item.channel+'</span></div></div>';
   });
   html+='</div>';
   document.getElementById('content').innerHTML=html;
