@@ -1,0 +1,719 @@
+{
+ "version": "2026-12-23",
+ "window": "2026-12-17 至 12-23",
+ "todayNew": [
+  {
+   "name": "公主为奴",
+   "channel": "CCTV6 电影频道",
+   "info": "片长92分钟\n12/23 0:24 播出",
+   "newToday": true
+  },
+  {
+   "name": "神龙策",
+   "channel": "CCTV6 电影频道",
+   "info": "片长99分钟\n12/23 1:56 播出",
+   "newToday": true
+  },
+  {
+   "name": "最后的维加斯",
+   "channel": "CCTV6 电影频道",
+   "info": "片长99分钟\n12/23 3:36 播出",
+   "newToday": true
+  },
+  {
+   "name": "桃花小霸王",
+   "channel": "CCTV6 电影频道",
+   "info": "片长100分钟\n12/23 6:32 播出",
+   "newToday": true
+  },
+  {
+   "name": "特别追踪",
+   "channel": "CCTV6 电影频道",
+   "info": "片长106分钟\n12/23 9:59 播出",
+   "newToday": true
+  },
+  {
+   "name": "金刚川",
+   "channel": "CCTV6 电影频道",
+   "info": "片长136分钟\n12/23 11:52 播出",
+   "newToday": true
+  },
+  {
+   "name": "清白的嫌疑人",
+   "channel": "CCTV6 电影频道",
+   "info": "片长107分钟\n12/23 14:08 播出",
+   "newToday": true
+  },
+  {
+   "name": "韩家军镖客",
+   "channel": "CCTV6 电影频道",
+   "info": "片长137分钟\n12/23 15:56 播出",
+   "newToday": true
+  },
+  {
+   "name": "绣衣使·西汉迷案",
+   "channel": "CCTV6 电影频道",
+   "info": "片长101分钟\n12/23 18:13 播出",
+   "newToday": true
+  },
+  {
+   "name": "重生",
+   "channel": "CCTV6 电影频道",
+   "info": "片长124分钟\n12/23 19:55 播出",
+   "newToday": true
+  },
+  {
+   "name": "未来战警",
+   "channel": "CCTV6 电影频道",
+   "info": "片长93分钟\n12/23 22:23 播出",
+   "newToday": true
+  },
+  {
+   "name": "止杀令",
+   "channel": "CCTV6 电影频道",
+   "info": "12/23 23:57 播出（跨零点续播）",
+   "newToday": true
+  },
+  {
+   "name": "智取华山",
+   "channel": "广西卫视",
+   "info": "12/23 14:40 播出（重温经典电影）",
+   "newToday": true
+  },
+  {
+   "name": "英雄儿女",
+   "channel": "广西卫视",
+   "info": "12/23 20:50 播出（重温经典电影）",
+   "newToday": true
+  },
+  {
+   "name": "依依向北风",
+   "channel": "CCTV17",
+   "info": "12/23 播放（第7-10集）",
+   "newToday": true
+  },
+  {
+   "name": "大决战",
+   "channel": "广西卫视+西藏卫视+CCTV8",
+   "info": "12/23 播放（第11-34集）",
+   "newToday": true
+  },
+  {
+   "name": "滹沱儿女",
+   "channel": "CCTV4",
+   "info": "12/23 播放（第10-14集）",
+   "newToday": true
+  },
+  {
+   "name": "能有多大事",
+   "channel": "CCTV8",
+   "info": "12/23 播放（第10-13集）",
+   "newToday": true
+  },
+  {
+   "name": "谷雨",
+   "channel": "CCTV8",
+   "info": "12/23 播放（第15-18集）",
+   "newToday": true
+  },
+  {
+   "name": "高兴的酸甜苦辣",
+   "channel": "CCTV8",
+   "info": "12/23 播放（第5-9集）",
+   "newToday": true
+  },
+  {
+   "name": "伪装者",
+   "channel": "延边卫视",
+   "info": "12/23 播放（第1集）",
+   "newToday": true
+  },
+  {
+   "name": "天下长河",
+   "channel": "宁夏卫视",
+   "info": "12/23 播放（第1集）",
+   "newToday": true
+  },
+  {
+   "name": "玉簟秋",
+   "channel": "河北卫视",
+   "info": "12/23 播放（第1集）",
+   "newToday": true
+  },
+  {
+   "name": "蒸蒸日上",
+   "channel": "广东卫视",
+   "info": "12/23 播放（第1-2集）",
+   "newToday": true
+  },
+  {
+   "name": "请你原谅我",
+   "channel": "西藏藏语卫视",
+   "info": "12/23 播放（第1集）",
+   "newToday": true
+  },
+  {
+   "name": "走西口",
+   "channel": "新疆卫视",
+   "info": "12/23 播放（第1集）",
+   "newToday": true
+  }
+ ],
+ "cctv6Movies": [
+  {
+   "name": "公主为奴",
+   "channel": "CCTV6 电影频道",
+   "info": "片长92分钟\n12/23 0:24 播出",
+   "newToday": true
+  },
+  {
+   "name": "神龙策",
+   "channel": "CCTV6 电影频道",
+   "info": "片长99分钟\n12/23 1:56 播出",
+   "newToday": true
+  },
+  {
+   "name": "最后的维加斯",
+   "channel": "CCTV6 电影频道",
+   "info": "片长99分钟\n12/23 3:36 播出",
+   "newToday": true
+  },
+  {
+   "name": "猎鹰追击",
+   "channel": "CCTV6 电影频道",
+   "info": "片长77分钟\n12/23 5:15 播出",
+   "newToday": false
+  },
+  {
+   "name": "桃花小霸王",
+   "channel": "CCTV6 电影频道",
+   "info": "片长100分钟\n12/23 6:32 播出",
+   "newToday": true
+  },
+  {
+   "name": "观山太保",
+   "channel": "CCTV6 电影频道",
+   "info": "片长106分钟\n12/23 8:12 播出",
+   "newToday": false
+  },
+  {
+   "name": "特别追踪",
+   "channel": "CCTV6 电影频道",
+   "info": "片长106分钟\n12/23 9:59 播出",
+   "newToday": true
+  },
+  {
+   "name": "金刚川",
+   "channel": "CCTV6 电影频道",
+   "info": "片长136分钟\n12/23 11:52 播出",
+   "newToday": true
+  },
+  {
+   "name": "清白的嫌疑人",
+   "channel": "CCTV6 电影频道",
+   "info": "片长107分钟\n12/23 14:08 播出",
+   "newToday": true
+  },
+  {
+   "name": "韩家军镖客",
+   "channel": "CCTV6 电影频道",
+   "info": "片长137分钟\n12/23 15:56 播出",
+   "newToday": true
+  },
+  {
+   "name": "绣衣使·西汉迷案",
+   "channel": "CCTV6 电影频道",
+   "info": "片长101分钟\n12/23 18:13 播出",
+   "newToday": true
+  },
+  {
+   "name": "重生",
+   "channel": "CCTV6 电影频道",
+   "info": "片长124分钟\n12/23 19:55 播出",
+   "newToday": true
+  },
+  {
+   "name": "未来战警",
+   "channel": "CCTV6 电影频道",
+   "info": "片长93分钟\n12/23 22:23 播出",
+   "newToday": true
+  },
+  {
+   "name": "止杀令",
+   "channel": "CCTV6 电影频道",
+   "info": "12/23 23:57 播出（跨零点续播）",
+   "newToday": true
+  },
+  {
+   "name": "智取华山",
+   "channel": "广西卫视",
+   "info": "12/23 14:40 播出（重温经典电影）",
+   "newToday": true
+  },
+  {
+   "name": "林海雪原",
+   "channel": "广西卫视",
+   "info": "12/23 18:40 播出（重温经典电影）",
+   "newToday": false
+  },
+  {
+   "name": "英雄儿女",
+   "channel": "广西卫视",
+   "info": "12/23 20:50 播出（重温经典电影）",
+   "newToday": true
+  }
+ ],
+ "itvMovies": [],
+ "dramas": [
+  {
+   "name": "依依向北风",
+   "channel": "CCTV17",
+   "info": "12/23 播放（第7-10集）",
+   "newToday": true
+  },
+  {
+   "name": "大决战",
+   "channel": "广西卫视+西藏卫视+CCTV8",
+   "info": "12/23 播放（第11-34集）",
+   "newToday": true
+  },
+  {
+   "name": "滹沱儿女",
+   "channel": "CCTV4",
+   "info": "12/23 播放（第10-14集）",
+   "newToday": true
+  },
+  {
+   "name": "能有多大事",
+   "channel": "CCTV8",
+   "info": "12/23 播放（第10-13集）",
+   "newToday": true
+  },
+  {
+   "name": "谷雨",
+   "channel": "CCTV8",
+   "info": "12/23 播放（第15-18集）",
+   "newToday": true
+  },
+  {
+   "name": "高兴的酸甜苦辣",
+   "channel": "CCTV8",
+   "info": "12/23 播放（第5-9集）",
+   "newToday": true
+  },
+  {
+   "name": "伪装者",
+   "channel": "延边卫视",
+   "info": "12/23 播放（第1集）",
+   "newToday": true
+  },
+  {
+   "name": "天下长河",
+   "channel": "宁夏卫视",
+   "info": "12/23 播放（第1集）",
+   "newToday": true
+  },
+  {
+   "name": "玉簟秋",
+   "channel": "河北卫视",
+   "info": "12/23 播放（第1集）",
+   "newToday": true
+  },
+  {
+   "name": "蒸蒸日上",
+   "channel": "广东卫视",
+   "info": "12/23 播放（第1-2集）",
+   "newToday": true
+  },
+  {
+   "name": "请你原谅我",
+   "channel": "西藏藏语卫视",
+   "info": "12/23 播放（第1集）",
+   "newToday": true
+  },
+  {
+   "name": "走西口",
+   "channel": "新疆卫视",
+   "info": "12/23 播放（第1集）",
+   "newToday": true
+  },
+  {
+   "name": "丁宝桢",
+   "channel": "CCTV11",
+   "info": "12/23 播放（第11-12集）",
+   "newToday": false
+  },
+  {
+   "name": "主角",
+   "channel": "西藏卫视+CCTV8",
+   "info": "12/23 播放（第14-39集）",
+   "newToday": false
+  },
+  {
+   "name": "亲爱的孩子们",
+   "channel": "CCTV8",
+   "info": "12/23 播放（第16-18集）",
+   "newToday": false
+  },
+  {
+   "name": "六姊妹",
+   "channel": "天津卫视+CCTV12",
+   "info": "12/23 播放（第11-27集）",
+   "newToday": false
+  },
+  {
+   "name": "唐宫奇案之青雾风鸣",
+   "channel": "CCTV11",
+   "info": "12/23 播放（第14-15集）",
+   "newToday": false
+  },
+  {
+   "name": "家在澳门",
+   "channel": "CCTV1",
+   "info": "12/23 播放（第9集）",
+   "newToday": false
+  },
+  {
+   "name": "小城大事",
+   "channel": "CCTV1",
+   "info": "12/23 播放（第31-35集）",
+   "newToday": false
+  },
+  {
+   "name": "山河锦绣",
+   "channel": "CCTV17",
+   "info": "12/23 播放（第10-13集）",
+   "newToday": false
+  },
+  {
+   "name": "广州风云",
+   "channel": "CCTV8",
+   "info": "12/23 播放（第15-16集）",
+   "newToday": false
+  },
+  {
+   "name": "心诉",
+   "channel": "CCTV8",
+   "info": "12/23 播放（第11-12集）",
+   "newToday": false
+  },
+  {
+   "name": "此刻的生活",
+   "channel": "CCTV1",
+   "info": "12/23 播放（第18-20集）",
+   "newToday": false
+  },
+  {
+   "name": "生命树",
+   "channel": "西藏卫视+CCTV11",
+   "info": "12/23 播放（第16-25集）",
+   "newToday": false
+  },
+  {
+   "name": "红石榴餐厅",
+   "channel": "CCTV4",
+   "info": "12/23 播放（第11-12集）",
+   "newToday": false
+  },
+  {
+   "name": "三十而已·曼谷篇",
+   "channel": "湖南卫视",
+   "info": "12/23 播放（第10-11集）",
+   "newToday": false
+  },
+  {
+   "name": "亮剑",
+   "channel": "新疆卫视",
+   "info": "12/23 播放（第26-29集）",
+   "newToday": false
+  },
+  {
+   "name": "伟大的长征",
+   "channel": "四川卫视",
+   "info": "12/23 播放（第30-31集）",
+   "newToday": false
+  },
+  {
+   "name": "侦察英雄",
+   "channel": "广东卫视",
+   "info": "12/23 播放（第3-4集）",
+   "newToday": false
+  },
+  {
+   "name": "兰香如故",
+   "channel": "东方卫视",
+   "info": "12/23 播放（第34-35集）",
+   "newToday": false
+  },
+  {
+   "name": "前行者",
+   "channel": "云南卫视",
+   "info": "12/23 播放（第30-31集）",
+   "newToday": false
+  },
+  {
+   "name": "包青天",
+   "channel": "云南卫视",
+   "info": "12/23 播放（第14-17集）",
+   "newToday": false
+  },
+  {
+   "name": "包青天之开封奇案",
+   "channel": "陕西卫视",
+   "info": "12/23 播放（第2-11集）",
+   "newToday": false
+  },
+  {
+   "name": "午夜蝴蝶",
+   "channel": "四川卫视",
+   "info": "12/23 播放（第27-28集）",
+   "newToday": false
+  },
+  {
+   "name": "古乐风华录",
+   "channel": "湖南卫视",
+   "info": "12/23 播放（第35-36集）",
+   "newToday": false
+  },
+  {
+   "name": "大生意人",
+   "channel": "天津卫视",
+   "info": "12/23 播放（第13-14集）",
+   "newToday": false
+  },
+  {
+   "name": "大西南剿匪记",
+   "channel": "宁夏卫视",
+   "info": "12/23 播放（第4-8集）",
+   "newToday": false
+  },
+  {
+   "name": "天狼星行动",
+   "channel": "四川卫视+广东卫视",
+   "info": "12/23 播放（第18-36集）",
+   "newToday": false
+  },
+  {
+   "name": "好好的时光",
+   "channel": "贵州卫视",
+   "info": "12/23 播放（第35-36集）",
+   "newToday": false
+  },
+  {
+   "name": "寻秦记",
+   "channel": "东方卫视",
+   "info": "12/23 播放（第11-21集）",
+   "newToday": false
+  },
+  {
+   "name": "小城良方",
+   "channel": "深圳卫视",
+   "info": "12/23 播放（第5-6集）",
+   "newToday": false
+  },
+  {
+   "name": "小巷人家",
+   "channel": "宁夏卫视",
+   "info": "12/23 播放（第13-17集）",
+   "newToday": false
+  },
+  {
+   "name": "幸福像花儿一样",
+   "channel": "宁夏卫视",
+   "info": "12/23 播放（第27集）",
+   "newToday": false
+  },
+  {
+   "name": "我和她的传奇情仇",
+   "channel": "天津卫视",
+   "info": "12/23 播放（第16-21集）",
+   "newToday": false
+  },
+  {
+   "name": "我的前半生",
+   "channel": "东方卫视",
+   "info": "12/23 播放（第14-19集）",
+   "newToday": false
+  },
+  {
+   "name": "手枪队",
+   "channel": "广东卫视",
+   "info": "12/23 播放（第42-45集）",
+   "newToday": false
+  },
+  {
+   "name": "摧毁",
+   "channel": "广西卫视",
+   "info": "12/23 播放（第32-33集）",
+   "newToday": false
+  },
+  {
+   "name": "新51号兵站",
+   "channel": "东方卫视",
+   "info": "12/23 播放（第6集）",
+   "newToday": false
+  },
+  {
+   "name": "旗袍旗袍",
+   "channel": "深圳卫视",
+   "info": "12/23 播放（第36-38集）",
+   "newToday": false
+  },
+  {
+   "name": "暗潮缉凶",
+   "channel": "东方卫视",
+   "info": "12/23 播放（第4-8集）",
+   "newToday": false
+  },
+  {
+   "name": "有翡",
+   "channel": "贵州卫视",
+   "info": "12/23 播放（第12-14集）",
+   "newToday": false
+  },
+  {
+   "name": "杀出黎明",
+   "channel": "宁夏卫视",
+   "info": "12/23 播放（第29-30集）",
+   "newToday": false
+  },
+  {
+   "name": "梅花红桃",
+   "channel": "广西卫视",
+   "info": "12/23 播放（第16-18集）",
+   "newToday": false
+  },
+  {
+   "name": "梦中的那片海",
+   "channel": "宁夏卫视",
+   "info": "12/23 播放（第10-12集）",
+   "newToday": false
+  },
+  {
+   "name": "江河日上",
+   "channel": "广东卫视",
+   "info": "12/23 播放（第2-3集）",
+   "newToday": false
+  },
+  {
+   "name": "深宫谍影",
+   "channel": "湖南卫视",
+   "info": "12/23 播放（第11-13集）",
+   "newToday": false
+  },
+  {
+   "name": "灼灼韶华",
+   "channel": "新疆卫视",
+   "info": "12/23 播放（第14-15集）",
+   "newToday": false
+  },
+  {
+   "name": "烟火人家",
+   "channel": "吉林卫视",
+   "info": "12/23 播放（第27集）",
+   "newToday": false
+  },
+  {
+   "name": "烽火山河",
+   "channel": "山西卫视",
+   "info": "12/23 播放（第18-19集）",
+   "newToday": false
+  },
+  {
+   "name": "狂飙",
+   "channel": "江西卫视+西藏卫视",
+   "info": "12/23 播放（第9-23集）",
+   "newToday": false
+  },
+  {
+   "name": "璀璨人生",
+   "channel": "湖南卫视",
+   "info": "12/23 播放（第9-15集）",
+   "newToday": false
+  },
+  {
+   "name": "盗火线",
+   "channel": "深圳卫视",
+   "info": "12/23 播放（第32-35集）",
+   "newToday": false
+  },
+  {
+   "name": "破冰行动",
+   "channel": "新疆卫视",
+   "info": "12/23 播放（第26-27集）",
+   "newToday": false
+  },
+  {
+   "name": "神枪",
+   "channel": "四川卫视+广西卫视",
+   "info": "12/23 播放（第20-26集）",
+   "newToday": false
+  },
+  {
+   "name": "神枪之倒刺",
+   "channel": "河南卫视",
+   "info": "12/23 播放（第26集）",
+   "newToday": false
+  },
+  {
+   "name": "红高粱",
+   "channel": "西藏卫视+陕西卫视",
+   "info": "12/23 播放（第24-60集）",
+   "newToday": false
+  },
+  {
+   "name": "绝境铸剑",
+   "channel": "宁夏卫视",
+   "info": "12/23 播放（第14-15集）",
+   "newToday": false
+  },
+  {
+   "name": "绝密543",
+   "channel": "新疆卫视",
+   "info": "12/23 播放（第41-44集）",
+   "newToday": false
+  },
+  {
+   "name": "薛平贵与王宝钏",
+   "channel": "贵州卫视",
+   "info": "12/23 播放（第22-29集）",
+   "newToday": false
+  },
+  {
+   "name": "醒来",
+   "channel": "天津卫视",
+   "info": "12/23 播放（第11-12集）",
+   "newToday": false
+  },
+  {
+   "name": "锁侠",
+   "channel": "深圳卫视",
+   "info": "12/23 播放（第7-12集）",
+   "newToday": false
+  },
+  {
+   "name": "锻刀之绝地重生",
+   "channel": "新疆卫视+重庆卫视",
+   "info": "12/23 播放（第8-23集）",
+   "newToday": false
+  },
+  {
+   "name": "雍正王朝",
+   "channel": "陕西卫视",
+   "info": "12/23 播放（第30-34集）",
+   "newToday": false
+  },
+  {
+   "name": "雪豹",
+   "channel": "云南卫视",
+   "info": "12/23 播放（第17-20集）",
+   "newToday": false
+  },
+  {
+   "name": "黎明决战",
+   "channel": "四川卫视",
+   "info": "12/23 播放（第6-8集）",
+   "newToday": false
+  }
+ ]
+}
